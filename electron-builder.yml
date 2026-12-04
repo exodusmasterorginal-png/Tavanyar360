@@ -1,0 +1,26 @@
+appId: ir.tavanir.tavanyar360
+productName: TavanYar360
+copyright: توان‌یار ۳۶۰ — پارک علم و فناوری خراسان
+directories:
+  output: dist-exe
+files:
+  - electron/**/*
+  - node_modules/**/*
+  - package.json
+extraResources:
+  - from: out
+    to: out
+    filter:
+      - "**/*"
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  artifactName: TavanYar360-Setup.exe
+nsis:
+  oneClick: true
+  perMachine: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: توان‌یار ۳۶۰
+publish: null
